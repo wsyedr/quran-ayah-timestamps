@@ -1,0 +1,2408 @@
+{
+  "$schema": "../schemas/reciters-index.schema.json",
+  "schema_version": "1.0.0",
+  "dataset_version": "1.0.0",
+  "generated_at": "2026-12-11",
+  "project": {
+    "name": "Quran Ayah Timestamps",
+    "maintainer": "Quranically (Sandala Labs)",
+    "app_store_url": "https://apps.apple.com/us/app/quranically/id6758282111",
+    "website_url": "https://www.sandalalabs.com",
+    "repository_url": "https://github.com/wsyedr/quran-ayah-timestamps",
+    "license": "CC-BY-4.0"
+  },
+  "stats": {
+    "reciters": 125,
+    "complete_quran_reciters": 102,
+    "surah_entries": 13183,
+    "timed_surahs": 13175,
+    "complete_timed_surahs": 13169,
+    "partial_timed_surahs": 6,
+    "unavailable_timed_surahs": 8,
+    "total_ayah_timestamps": 713963,
+    "by_timings_source": {
+      "quranically-mms-ctc": 5317,
+      "mp3quran": 4666,
+      "qul-quranicaudio": 2964,
+      "tarteel": 228
+    }
+  },
+  "reciters": [
+    {
+      "id": "abdelmoujib-benkirane",
+      "name": "Abdelmoujib Benkirane",
+      "style": null,
+      "riwayah": "warsh",
+      "riwayah_name": "Warsh 'an Nafi'",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/abdelmoujib-benkirane/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdelmoujib-benkirane.json"
+    },
+    {
+      "id": "abdul-basit-abdul-samad-mujawwad",
+      "name": "Abdul Basit Abdul Samad (Mujawwad)",
+      "style": "Mujawwad",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdul-basit-abdul-samad-mujawwad.json"
+    },
+    {
+      "id": "abdul-basit-abdul-samad-murattal",
+      "name": "Abdul Basit Abdul Samad",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/abdul_baset/murattal/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/abdul-basit-abdul-samad-murattal.json"
+    },
+    {
+      "id": "abdul-rahman-bin-abdul-razzaq-al-badr",
+      "name": "Abdul Rahman bin Abdul Razzaq Al Badr",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/A-AlBadr/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdul-rahman-bin-abdul-razzaq-al-badr.json"
+    },
+    {
+      "id": "abdulaziz-alturki",
+      "name": "Abdulaziz Alturki",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/a_turki/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdulaziz-alturki.json"
+    },
+    {
+      "id": "abdulaziz-az-zahrani",
+      "name": "Abdulaziz Az-Zahrani",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server9.mp3quran.net/zahrani/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdulaziz-az-zahrani.json"
+    },
+    {
+      "id": "abdulbadi-ghailan",
+      "name": "Abdulbadi Ghailan",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/abdulbadi-ghailan/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdulbadi-ghailan.json"
+    },
+    {
+      "id": "abdulelah-bin-aoun",
+      "name": "Abdulelah bin Aoun",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/a_binaoun/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdulelah-bin-aoun.json"
+    },
+    {
+      "id": "abdullah-abdal",
+      "name": "Abdullah Abdal",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/a_abdl/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdullah-abdal.json"
+    },
+    {
+      "id": "abdullah-al-juhani",
+      "name": "Abdullah Al-Juhani",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/abdullaah_3awwaad_al-juhaynee/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/abdullah-al-juhani.json"
+    },
+    {
+      "id": "abdullah-al-khalaf",
+      "name": "Abdullah Al-Khalaf",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/khalf/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdullah-al-khalaf.json"
+    },
+    {
+      "id": "abdullah-al-mishal",
+      "name": "Abdullah Al-Mishal",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/a-almishal/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 11,
+      "timed_surah_count": 11,
+      "complete_timed_surah_count": 11,
+      "ayah_timestamp_count": 644,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdullah-al-mishal.json"
+    },
+    {
+      "id": "abdullah-al-mousa",
+      "name": "Abdullah Al-Mousa",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/mousa/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdullah-al-mousa.json"
+    },
+    {
+      "id": "abdullah-albuajan",
+      "name": "Abdullah Albuajan",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/buajan/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdullah-albuajan.json"
+    },
+    {
+      "id": "abdullah-alqarafi",
+      "name": "Abdullah Alqarafi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/abdullah-qarafi/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdullah-alqarafi.json"
+    },
+    {
+      "id": "abdullah-basfer",
+      "name": "Abdullah Basfer",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/bsfr/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 113,
+      "ayah_timestamp_count": 6235,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdullah-basfer.json"
+    },
+    {
+      "id": "abdullah-bukhari",
+      "name": "Abdullah Bukhari",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/a_bukhari/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 80,
+      "timed_surah_count": 80,
+      "complete_timed_surah_count": 80,
+      "ayah_timestamp_count": 2770,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdullah-bukhari.json"
+    },
+    {
+      "id": "abdullah-kamel",
+      "name": "Abdullah Kamel",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/kamel/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdullah-kamel.json"
+    },
+    {
+      "id": "abdullah-matroud",
+      "name": "Abdullah Matroud",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/abdullah_matroud/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/abdullah-matroud.json"
+    },
+    {
+      "id": "abdullah-qaulan",
+      "name": "Abdullah Qaulan",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/gulan/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdullah-qaulan.json"
+    },
+    {
+      "id": "abdulmalik-alaskar",
+      "name": "Abdulmalik Alaskar",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/a_alaskar/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 7,
+      "timed_surah_count": 7,
+      "complete_timed_surah_count": 7,
+      "ayah_timestamp_count": 392,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/abdulmalik-alaskar.json"
+    },
+    {
+      "id": "abdulmohsen-al-qasim",
+      "name": "Abdulmohsen Al-Qasim",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/qasm/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 112,
+      "ayah_timestamp_count": 6212,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdulmohsen-al-qasim.json"
+    },
+    {
+      "id": "abdulrahman-al-majed",
+      "name": "Abdulrahman Al-Majed",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server10.mp3quran.net/a_majed/",
+      "audio_host": "server10.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdulrahman-al-majed.json"
+    },
+    {
+      "id": "abdulrasheed-soufi",
+      "name": "Abdulrasheed Soufi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/soufi/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdulrasheed-soufi.json"
+    },
+    {
+      "id": "abdulwali-al-arkani",
+      "name": "Abdulwali Al-Arkani",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/arkani/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/abdulwali-al-arkani.json"
+    },
+    {
+      "id": "abdur-rahman-as-sudais",
+      "name": "Abdur Rahman As-Sudais",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/abdurrahmaan_as_sudais/murattal/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/abdur-rahman-as-sudais.json"
+    },
+    {
+      "id": "abu-bakr-al-shatri",
+      "name": "Abu Bakr Al-Shatri",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/abu_bakr_shatri/murattal/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/abu-bakr-al-shatri.json"
+    },
+    {
+      "id": "adel-al-khalbany",
+      "name": "Adel Al-Khalbany",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/a_klb/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/adel-al-khalbany.json"
+    },
+    {
+      "id": "adel-ryyan",
+      "name": "Adel Ryyan",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/ryan/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/adel-ryyan.json"
+    },
+    {
+      "id": "ahmad-alhuthaifi",
+      "name": "Ahmad Alhuthaifi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/ahmad_huth/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 110,
+      "timed_surah_count": 110,
+      "complete_timed_surah_count": 110,
+      "ayah_timestamp_count": 5861,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/ahmad-alhuthaifi.json"
+    },
+    {
+      "id": "ahmad-alnufais",
+      "name": "Ahmad Alnufais",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://audio-cdn.tarteel.ai/quran/surah/alnufais/",
+      "audio_host": "audio-cdn.tarteel.ai",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "tarteel"
+      ],
+      "file": "data/reciters/ahmad-alnufais.json"
+    },
+    {
+      "id": "ahmad-deban",
+      "name": "Ahmad Deban",
+      "style": null,
+      "riwayah": "shubah",
+      "riwayah_name": "Shu'bah 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/deban/Rewayat-Sho-bah-A-n-Asim/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 111,
+      "complete_timed_surah_count": 111,
+      "ayah_timestamp_count": 5654,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/ahmad-deban.json"
+    },
+    {
+      "id": "ahmad-shaheen",
+      "name": "Ahmad Shaheen",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/shaheen/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/ahmad-shaheen.json"
+    },
+    {
+      "id": "ahmad-talib-bin-humaid",
+      "name": "Ahmad Talib bin Humaid",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/a_binhameed/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 107,
+      "timed_surah_count": 107,
+      "complete_timed_surah_count": 107,
+      "ayah_timestamp_count": 5561,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/ahmad-talib-bin-humaid.json"
+    },
+    {
+      "id": "ahmed-al-swailem",
+      "name": "Ahmed Al-Swailem",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/swlim/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/ahmed-al-swailem.json"
+    },
+    {
+      "id": "ahmed-amer",
+      "name": "Ahmed Amer",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server10.mp3quran.net/Aamer/",
+      "audio_host": "server10.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/ahmed-amer.json"
+    },
+    {
+      "id": "akram-al-alaqmi",
+      "name": "Akram Al-Alaqmi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/akram_al_alaqmi/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/akram-al-alaqmi.json"
+    },
+    {
+      "id": "alashri-omran",
+      "name": "Alashri Omran",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server9.mp3quran.net/omran/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 113,
+      "timed_surah_count": 113,
+      "complete_timed_surah_count": 113,
+      "ayah_timestamp_count": 6224,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/alashri-omran.json"
+    },
+    {
+      "id": "alfateh-alzubair",
+      "name": "Alfateh Alzubair",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/fateh/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/alfateh-alzubair.json"
+    },
+    {
+      "id": "ali-abo-hashim",
+      "name": "Ali Abo-Hashim",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server9.mp3quran.net/abo_hashim/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 14,
+      "timed_surah_count": 14,
+      "complete_timed_surah_count": 14,
+      "ayah_timestamp_count": 1105,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/ali-abo-hashim.json"
+    },
+    {
+      "id": "ali-al-hudhayfi",
+      "name": "Ali al-Hudhayfi",
+      "style": null,
+      "riwayah": "qalun",
+      "riwayah_name": "Qalun 'an Nafi'",
+      "verse_numbering": "madani",
+      "audio_base_url": "https://server9.mp3quran.net/huthifi_qalon/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6214,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/ali-al-hudhayfi.json"
+    },
+    {
+      "id": "ali-jabir",
+      "name": "Ali Jabir",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/ali_jaber/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/ali-jabir.json"
+    },
+    {
+      "id": "alijon-qori",
+      "name": "Alijon Qori",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/alijon-hamdan/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/alijon-qori.json"
+    },
+    {
+      "id": "alwaleed-alshamsan",
+      "name": "Alwaleed Alshamsan",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/shamsan/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 71,
+      "timed_surah_count": 71,
+      "complete_timed_surah_count": 71,
+      "ayah_timestamp_count": 2785,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/alwaleed-alshamsan.json"
+    },
+    {
+      "id": "alzain-mohammad-ahmad",
+      "name": "Alzain Mohammad Ahmad",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server9.mp3quran.net/alzain/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/alzain-mohammad-ahmad.json"
+    },
+    {
+      "id": "anas-alemadi",
+      "name": "Anas Alemadi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/a_alemadi/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/anas-alemadi.json"
+    },
+    {
+      "id": "asim-al-luhaidan",
+      "name": "Asim Al-Luhaidan",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/asim-luhaidan/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/asim-al-luhaidan.json"
+    },
+    {
+      "id": "aziz-alili",
+      "name": "Aziz Alili",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/aziz_alili/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/aziz-alili.json"
+    },
+    {
+      "id": "badr-al-turki",
+      "name": "Badr Al-Turki",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server10.mp3quran.net/bader/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server10.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/badr-al-turki.json"
+    },
+    {
+      "id": "bandar-baleela",
+      "name": "Bandar Baleela",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/bandar_baleela/complete/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/bandar-baleela.json"
+    },
+    {
+      "id": "fares-abbad",
+      "name": "Fares Abbad",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/fares/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/fares-abbad.json"
+    },
+    {
+      "id": "hady-toure",
+      "name": "Hady Toure",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/hadi_toure/mp3/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/hady-toure.json"
+    },
+    {
+      "id": "haitham-aldukhain",
+      "name": "Haitham Aldukhain",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/h_dukhain/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/haitham-aldukhain.json"
+    },
+    {
+      "id": "hani-ar-rifai",
+      "name": "Hani Ar Rifai",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/hani_ar_rifai/murattal/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/hani-ar-rifai.json"
+    },
+    {
+      "id": "hasan-saleh",
+      "name": "Hasan Saleh",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/h_saleh/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/hasan-saleh.json"
+    },
+    {
+      "id": "hazza-al-balushi",
+      "name": "Hazza Al-Balushi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server11.mp3quran.net/hazza/",
+      "audio_host": "server11.mp3quran.net",
+      "surah_count": 91,
+      "timed_surah_count": 91,
+      "complete_timed_surah_count": 91,
+      "ayah_timestamp_count": 3955,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/hazza-al-balushi.json"
+    },
+    {
+      "id": "hitham-aljadani",
+      "name": "Hitham Aljadani",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/hitham/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 101,
+      "timed_surah_count": 101,
+      "complete_timed_surah_count": 101,
+      "ayah_timestamp_count": 5671,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/hitham-aljadani.json"
+    },
+    {
+      "id": "ibrahim-al-jebreen",
+      "name": "Ibrahim Al-Jebreen",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/jbreen/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 107,
+      "timed_surah_count": 107,
+      "complete_timed_surah_count": 107,
+      "ayah_timestamp_count": 5565,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/ibrahim-al-jebreen.json"
+    },
+    {
+      "id": "ibrahim-al-shahri",
+      "name": "Ibrahim Al-Shahri",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/Ibrahim-Al-Shahri/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 113,
+      "timed_surah_count": 113,
+      "complete_timed_surah_count": 113,
+      "ayah_timestamp_count": 6137,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/ibrahim-al-shahri.json"
+    },
+    {
+      "id": "ibrahim-kshidan",
+      "name": "Ibrahim Kshidan",
+      "style": null,
+      "riwayah": "qalun",
+      "riwayah_name": "Qalun 'an Nafi'",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/i_kshidan/Rewayat-Qalon-A-n-Nafi/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/ibrahim-kshidan.json"
+    },
+    {
+      "id": "idrees-abkr",
+      "name": "Idrees Abkr",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/abkr/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/idrees-abkr.json"
+    },
+    {
+      "id": "islam-sobhi",
+      "name": "Islam Sobhi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/islam/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 109,
+      "timed_surah_count": 109,
+      "complete_timed_surah_count": 109,
+      "ayah_timestamp_count": 5845,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/islam-sobhi.json"
+    },
+    {
+      "id": "issa-omar-sanankoua",
+      "name": "Issa Omar Sanankoua",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/i_sanankoua/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/issa-omar-sanankoua.json"
+    },
+    {
+      "id": "khalid-abdulkafi",
+      "name": "Khalid Abdulkafi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server11.mp3quran.net/kafi/",
+      "audio_host": "server11.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/khalid-abdulkafi.json"
+    },
+    {
+      "id": "khalid-al-jalil",
+      "name": "Khalid Al-Jalil",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/khalid_jalil/murattal/mp3/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/khalid-al-jalil.json"
+    },
+    {
+      "id": "khalid-alsharekh",
+      "name": "Khalid Alsharekh",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/sharekh/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 64,
+      "timed_surah_count": 63,
+      "complete_timed_surah_count": 63,
+      "ayah_timestamp_count": 3012,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/khalid-alsharekh.json"
+    },
+    {
+      "id": "khalid-alziyadi",
+      "name": "Khalid Alziyadi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/khalid-ziyadi/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/khalid-alziyadi.json"
+    },
+    {
+      "id": "khalid-mohammadi",
+      "name": "Khalid Mohammadi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/kh_mohammadi/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 111,
+      "complete_timed_surah_count": 111,
+      "ayah_timestamp_count": 5574,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/khalid-mohammadi.json"
+    },
+    {
+      "id": "khalifah-taniji",
+      "name": "Khalifah Taniji",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/khalifah_taniji/murattal/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/khalifah-taniji.json"
+    },
+    {
+      "id": "maher-al-muaqily",
+      "name": "Maher Al-Muaqily",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://audio-cdn.tarteel.ai/quran/surah/maher-al-muaiqly_1424_1425/murattal/mp3/",
+      "audio_host": "audio-cdn.tarteel.ai",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 111,
+      "ayah_timestamp_count": 6233,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "tarteel"
+      ],
+      "file": "data/reciters/maher-al-muaqily.json"
+    },
+    {
+      "id": "mahmood-alsheimy",
+      "name": "Mahmood AlSheimy",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server10.mp3quran.net/sheimy/",
+      "audio_host": "server10.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/mahmood-alsheimy.json"
+    },
+    {
+      "id": "mahmoud-al-husary-mujawwad",
+      "name": "Mahmoud Al-Husary (Mujawwad)",
+      "style": "Mujawwad",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/mahmood_khaleel_al-husaree_iza3a/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/mahmoud-al-husary-mujawwad.json"
+    },
+    {
+      "id": "mahmoud-al-husary-murattal",
+      "name": "Mahmoud Al-Husary (Murattal)",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/khalil_al_husary/murattal/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/mahmoud-al-husary-murattal.json"
+    },
+    {
+      "id": "mahmoud-harfoush",
+      "name": "Mahmoud Harfoush",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/mahmoud-harfoush/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/mahmoud-harfoush.json"
+    },
+    {
+      "id": "majed-al-zamil",
+      "name": "Majed Al-Zamil",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server9.mp3quran.net/zaml/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/majed-al-zamil.json"
+    },
+    {
+      "id": "mansour-al-salemi",
+      "name": "Mansour Al-Salemi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/mansor/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/mansour-al-salemi.json"
+    },
+    {
+      "id": "mishari-rashid-al-afasy",
+      "name": "Mishari Rashid Al-Afasy",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/mishari-rashid-al-afasy.json"
+    },
+    {
+      "id": "mohammad-al-tablaway",
+      "name": "Mohammad Al-Tablaway",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server12.mp3quran.net/tblawi/",
+      "audio_host": "server12.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/mohammad-al-tablaway.json"
+    },
+    {
+      "id": "mohammad-albukheet",
+      "name": "Mohammad Albukheet",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/bukheet/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/mohammad-albukheet.json"
+    },
+    {
+      "id": "mohammad-almonshed",
+      "name": "Mohammad AlMonshed",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server10.mp3quran.net/monshed/",
+      "audio_host": "server10.mp3quran.net",
+      "surah_count": 110,
+      "timed_surah_count": 110,
+      "complete_timed_surah_count": 110,
+      "ayah_timestamp_count": 6109,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/mohammad-almonshed.json"
+    },
+    {
+      "id": "mohammad-dibirov",
+      "name": "Mohammad Dibirov",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/muhammad-dibirov/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 24,
+      "timed_surah_count": 24,
+      "complete_timed_surah_count": 24,
+      "ayah_timestamp_count": 2135,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/mohammad-dibirov.json"
+    },
+    {
+      "id": "mohammad-khalil-al-qari",
+      "name": "Mohammad Khalil Al-Qari",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/m_qari/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/mohammad-khalil-al-qari.json"
+    },
+    {
+      "id": "mohammed-al-lohaidan",
+      "name": "Mohammed Al-Lohaidan",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/lhdan/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/mohammed-al-lohaidan.json"
+    },
+    {
+      "id": "mohammed-al-zubaidi",
+      "name": "Mohammed Al-Zubaidi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/muhammad-zubaidi/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/mohammed-al-zubaidi.json"
+    },
+    {
+      "id": "mohammed-ayyub",
+      "name": "Mohammed Ayyub",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/ayyub/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/mohammed-ayyub.json"
+    },
+    {
+      "id": "muhammad-al-faqih",
+      "name": "Muhammad Al Faqih",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/M_Alfaqih/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/muhammad-al-faqih.json"
+    },
+    {
+      "id": "muhammad-burhaji",
+      "name": "Muhammad Burhaji",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/M_Burhaji/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/muhammad-burhaji.json"
+    },
+    {
+      "id": "muhammad-jibreel",
+      "name": "Muhammad Jibreel",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/muhammad_jibreel/complete/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/muhammad-jibreel.json"
+    },
+    {
+      "id": "muhammad-siddiq-al-minshawi",
+      "name": "Muhammad Siddiq Al-Minshawi",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/siddiq_minshawi/murattal/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/muhammad-siddiq-al-minshawi.json"
+    },
+    {
+      "id": "mukhtar-al-haj",
+      "name": "Mukhtar Al-Haj",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/mukhtar_haj/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/mukhtar-al-haj.json"
+    },
+    {
+      "id": "mustapha-gharbi",
+      "name": "Mustapha Gharbi",
+      "style": null,
+      "riwayah": "warsh",
+      "riwayah_name": "Warsh 'an Nafi'",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server15.mp3quran.net/m-gharbi/Rewayat-Warsh-A-n-Nafi/",
+      "audio_host": "server15.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/mustapha-gharbi.json"
+    },
+    {
+      "id": "nabil-al-rifay",
+      "name": "Nabil Al Rifay",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server9.mp3quran.net/nabil/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran",
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/nabil-al-rifay.json"
+    },
+    {
+      "id": "nasser-al-qatami",
+      "name": "Nasser Al-Qatami",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/nasser_bin_ali_alqatami/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/nasser-al-qatami.json"
+    },
+    {
+      "id": "nasser-alosfor",
+      "name": "Nasser Alosfor",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/alosfor/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/nasser-alosfor.json"
+    },
+    {
+      "id": "noreen-mohammad-siddiq",
+      "name": "Noreen Mohammad Siddiq",
+      "style": null,
+      "riwayah": "al-duri",
+      "riwayah_name": "Al-Duri 'an Abi 'Amr",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/nourin_siddig/Rewayat-Aldori-A-n-Abi-Amr/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/noreen-mohammad-siddiq.json"
+    },
+    {
+      "id": "okasha-kameny",
+      "name": "Okasha Kameny",
+      "style": null,
+      "riwayah": "al-bazzi",
+      "riwayah_name": "Al-Bazzi 'an Ibn Kathir",
+      "verse_numbering": "makki",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/okasha-kameny/r2/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6220,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/okasha-kameny.json"
+    },
+    {
+      "id": "omar-al-darweez",
+      "name": "Omar Al Darweez",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/darweez/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/omar-al-darweez.json"
+    },
+    {
+      "id": "peshawa-qadr-al-kurdi",
+      "name": "Peshawa Qadr Al-Kurdi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/peshawa/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/peshawa-qadr-al-kurdi.json"
+    },
+    {
+      "id": "raad-al-kurdi",
+      "name": "Raad Al Kurdi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/kurdi/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/raad-al-kurdi.json"
+    },
+    {
+      "id": "rami-aldeais",
+      "name": "Rami Aldeais",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/rami/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/rami-aldeais.json"
+    },
+    {
+      "id": "saad-al-ghamdi-mp3quran",
+      "name": "Saad Al-Ghamdi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server7.mp3quran.net/s_gmd/",
+      "audio_host": "server7.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/saad-al-ghamdi-mp3quran.json"
+    },
+    {
+      "id": "saad-al-ghamdi-quranicaudio",
+      "name": "Saad Al-Ghamdi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/sa3d_al-ghaamidi/complete/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/saad-al-ghamdi-quranicaudio.json"
+    },
+    {
+      "id": "sahl-yasin",
+      "name": "Sahl Yasin",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/sahl_yaaseen/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/sahl-yasin.json"
+    },
+    {
+      "id": "salah-al-budair",
+      "name": "Salah Al-Budair",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/salahbudair/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/salah-al-budair.json"
+    },
+    {
+      "id": "salah-alhashim",
+      "name": "Salah Alhashim",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://cdn.mp3quran.net/audio/salah-hashim/r1/",
+      "audio_host": "cdn.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/salah-alhashim.json"
+    },
+    {
+      "id": "salah-bukhatir",
+      "name": "Salah Bukhatir",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/salaah_bukhaatir/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/salah-bukhatir.json"
+    },
+    {
+      "id": "salah-musali",
+      "name": "Salah Musali",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server14.mp3quran.net/musali/",
+      "audio_host": "server14.mp3quran.net",
+      "surah_count": 49,
+      "timed_surah_count": 49,
+      "complete_timed_surah_count": 49,
+      "ayah_timestamp_count": 1040,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/salah-musali.json"
+    },
+    {
+      "id": "saleh-al-talib",
+      "name": "Saleh Al-Talib",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server9.mp3quran.net/tlb/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 33,
+      "timed_surah_count": 33,
+      "complete_timed_surah_count": 33,
+      "ayah_timestamp_count": 1577,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/saleh-al-talib.json"
+    },
+    {
+      "id": "saleh-alquraishi",
+      "name": "Saleh Alquraishi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/s_alquraishi/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 113,
+      "complete_timed_surah_count": 113,
+      "ayah_timestamp_count": 6200,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/saleh-alquraishi.json"
+    },
+    {
+      "id": "salman-alsadeiq",
+      "name": "Salman Alsadeiq",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/s_sadeiq/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/salman-alsadeiq.json"
+    },
+    {
+      "id": "sami-al-dosari",
+      "name": "Sami Al-Dosari",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/sami_dosr/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 53,
+      "timed_surah_count": 53,
+      "complete_timed_surah_count": 53,
+      "ayah_timestamp_count": 1839,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/sami-al-dosari.json"
+    },
+    {
+      "id": "sami-al-hasn",
+      "name": "Sami Al-Hasn",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server8.mp3quran.net/sami_hsn/",
+      "audio_host": "server8.mp3quran.net",
+      "surah_count": 28,
+      "timed_surah_count": 28,
+      "complete_timed_surah_count": 28,
+      "ayah_timestamp_count": 1049,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/sami-al-hasn.json"
+    },
+    {
+      "id": "saud-al-shuraim",
+      "name": "Saud Al-Shuraim",
+      "style": "Murattal",
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/qdc/saud_ash-shuraym/murattal/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/saud-al-shuraim.json"
+    },
+    {
+      "id": "sayed-ahmad-hashemi",
+      "name": "Sayed Ahmad Hashemi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/s_hashemi/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/sayed-ahmad-hashemi.json"
+    },
+    {
+      "id": "shirazad-taher",
+      "name": "Shirazad Taher",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server12.mp3quran.net/taher/",
+      "audio_host": "server12.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/shirazad-taher.json"
+    },
+    {
+      "id": "tawfeeq-as-sayegh",
+      "name": "Tawfeeq As-Sayegh",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/twfeeq/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/tawfeeq-as-sayegh.json"
+    },
+    {
+      "id": "wadeea-al-yamani",
+      "name": "Wadeea Al-Yamani",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/wdee3/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/wadeea-al-yamani.json"
+    },
+    {
+      "id": "yahya-hawwa",
+      "name": "Yahya Hawwa",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server12.mp3quran.net/yahya/",
+      "audio_host": "server12.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/yahya-hawwa.json"
+    },
+    {
+      "id": "yasser-ad-dussary",
+      "name": "Yasser Ad-Dussary",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://download.quranicaudio.com/quran/yasser_ad-dussary/",
+      "audio_host": "download.quranicaudio.com",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "qul-quranicaudio"
+      ],
+      "file": "data/reciters/yasser-ad-dussary.json"
+    },
+    {
+      "id": "yasser-al-faylakawi",
+      "name": "Yasser Al-Faylakawi",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server6.mp3quran.net/fyl/",
+      "audio_host": "server6.mp3quran.net",
+      "surah_count": 88,
+      "timed_surah_count": 88,
+      "complete_timed_surah_count": 88,
+      "ayah_timestamp_count": 5287,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/yasser-al-faylakawi.json"
+    },
+    {
+      "id": "yasser-salamah",
+      "name": "Yasser Salamah",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server12.mp3quran.net/salamah/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server12.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/yasser-salamah.json"
+    },
+    {
+      "id": "younes-souilass",
+      "name": "Younes Souilass",
+      "style": null,
+      "riwayah": "warsh",
+      "riwayah_name": "Warsh 'an Nafi'",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/souilass/Rewayat-Warsh-A-n-Nafi/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 65,
+      "timed_surah_count": 65,
+      "complete_timed_surah_count": 65,
+      "ayah_timestamp_count": 4323,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/younes-souilass.json"
+    },
+    {
+      "id": "yusuf-al-aidroos",
+      "name": "Yusuf Al-Aidroos",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server16.mp3quran.net/Y_ALaidroos/Rewayat-Hafs-A-n-Assem/",
+      "audio_host": "server16.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/yusuf-al-aidroos.json"
+    },
+    {
+      "id": "zakaria-hamamah",
+      "name": "Zakaria Hamamah",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server9.mp3quran.net/zakariya/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 7,
+      "timed_surah_count": 7,
+      "complete_timed_surah_count": 7,
+      "ayah_timestamp_count": 351,
+      "is_complete_quran": false,
+      "timings_sources": [
+        "quranically-mms-ctc"
+      ],
+      "file": "data/reciters/zakaria-hamamah.json"
+    },
+    {
+      "id": "zaki-daghistani",
+      "name": "Zaki Daghistani",
+      "style": null,
+      "riwayah": "hafs",
+      "riwayah_name": "Hafs 'an 'Asim",
+      "verse_numbering": "hafs",
+      "audio_base_url": "https://server9.mp3quran.net/zaki/",
+      "audio_host": "server9.mp3quran.net",
+      "surah_count": 114,
+      "timed_surah_count": 114,
+      "complete_timed_surah_count": 114,
+      "ayah_timestamp_count": 6236,
+      "is_complete_quran": true,
+      "timings_sources": [
+        "mp3quran"
+      ],
+      "file": "data/reciters/zaki-daghistani.json"
+    }
+  ]
+}

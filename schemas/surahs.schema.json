@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/wsyedr/quran-ayah-timestamps/main/schemas/surahs.schema.json",
+  "title": "Quran Surahs Reference Metadata",
+  "description": "Canonical metadata for all 114 surahs of the Quran, including Hafs 'an 'Asim (Kufi) ayah counts.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "total_surahs",
+    "total_ayahs_hafs",
+    "surahs"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "total_surahs": {
+      "type": "integer",
+      "const": 114
+    },
+    "total_ayahs_hafs": {
+      "type": "integer",
+      "const": 6236
+    },
+    "surahs": {
+      "type": "array",
+      "minItems": 114,
+      "maxItems": 114,
+      "items": {
+        "type": "object",
+        "required": [
+          "surah",
+          "name",
+          "english_name",
+          "ayah_count_hafs"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "surah": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 114
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "english_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ayah_count_hafs": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 286
+          }
+        }
+      }
+    }
+  }
+}

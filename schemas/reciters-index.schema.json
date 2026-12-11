@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/wsyedr/quran-ayah-timestamps/main/schemas/reciters-index.schema.json",
+  "title": "Quran Ayah Timestamps - Reciters Master Index",
+  "description": "Catalog index of all reciters in the Quranically open-source ayah timestamps dataset, with summary statistics, audio host info, riwayah metadata, and per-reciter file paths.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dataset_version",
+    "generated_at",
+    "project",
+    "stats",
+    "reciters"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "dataset_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "project": {
+      "type": "object",
+      "required": [
+        "name",
+        "maintainer",
+        "app_store_url",
+        "website_url",
+        "repository_url",
+        "license"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "maintainer": { "type": "string" },
+        "app_store_url": { "type": "string", "format": "uri" },
+        "website_url": { "type": "string", "format": "uri" },
+        "repository_url": { "type": "string", "format": "uri" },
+        "license": { "type": "string" }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "required": [
+        "reciters",
+        "complete_quran_reciters",
+        "surah_entries",
+        "timed_surahs",
+        "complete_timed_surahs",
+        "partial_timed_surahs",
+        "unavailable_timed_surahs",
+        "total_ayah_timestamps",
+        "by_timings_source"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "reciters": { "type": "integer", "minimum": 1 },
+        "complete_quran_reciters": { "type": "integer", "minimum": 0 },
+        "surah_entries": { "type": "integer", "minimum": 1 },
+        "timed_surahs": { "type": "integer", "minimum": 0 },
+        "complete_timed_surahs": { "type": "integer", "minimum": 0 },
+        "partial_timed_surahs": { "type": "integer", "minimum": 0 },
+        "unavailable_timed_surahs": { "type": "integer", "minimum": 0 },
+        "total_ayah_timestamps": { "type": "integer", "minimum": 0 },
+        "by_timings_source": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "reciters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "style",
+          "riwayah",
+          "riwayah_name",
+          "verse_numbering",
+          "audio_base_url",
+          "audio_host",
+          "surah_count",
+          "timed_surah_count",
+          "complete_timed_surah_count",
+          "ayah_timestamp_count",
+          "is_complete_quran",
+          "timings_sources",
+          "file"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": { "type": "string", "minLength": 1 },
+          "style": {
+            "type": ["string", "null"],
+            "enum": ["Murattal", "Mujawwad", "Muallim", "Taraweeh", null]
+          },
+          "riwayah": {
+            "type": "string",
+            "enum": ["hafs", "warsh", "qalun", "shubah", "al-duri", "al-bazzi"]
+          },
+          "riwayah_name": { "type": "string", "minLength": 1 },
+          "verse_numbering": {
+            "type": "string",
+            "enum": ["hafs", "madani", "makki"]
+          },
+          "audio_base_url": {
+            "type": "string",
+            "pattern": "^https://.+/$"
+          },
+          "audio_host": { "type": "string", "minLength": 1 },
+          "surah_count": { "type": "integer", "minimum": 1, "maximum": 114 },
+          "timed_surah_count": { "type": "integer", "minimum": 0, "maximum": 114 },
+          "complete_timed_surah_count": { "type": "integer", "minimum": 0, "maximum": 114 },
+          "ayah_timestamp_count": { "type": "integer", "minimum": 0 },
+          "is_complete_quran": { "type": "boolean" },
+          "timings_sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": ["quranically-mms-ctc", "mp3quran", "qul-quranicaudio", "tarteel"]
+            },
+            "uniqueItems": true
+          },
+          "file": {
+            "type": "string",
+            "pattern": "^data/reciters/[a-z0-9-]+\\.json$"
+          }
+        }
+      }
+    }
+  }
+}

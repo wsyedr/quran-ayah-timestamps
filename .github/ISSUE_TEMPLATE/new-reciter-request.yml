@@ -1,0 +1,34 @@
+name: New Reciter Request
+description: Request adding a reciter with publicly accessible surah-level HTTPS MP3 recordings.
+title: "[New Reciter] <Reciter Name>"
+labels: ["new-reciter"]
+body:
+  - type: input
+    id: reciter_name
+    attributes:
+      label: Reciter Name
+      placeholder: e.g., Sheikh ...
+    validations:
+      required: true
+  - type: input
+    id: riwayah
+    attributes:
+      label: Riwayah & Style
+      placeholder: "Hafs 'an 'Asim (Murattal)"
+    validations:
+      required: true
+  - type: input
+    id: audio_base_url
+    attributes:
+      label: Public HTTPS Audio Base URL
+      description: Must be surah-level gapless MP3s (e.g., on mp3quran.net or quranicaudio.com).
+      placeholder: https://server16.mp3quran.net/.../
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes
+      description: Mention how many surahs are available or if upstream timestamps already exist.
+    validations:
+      required: false

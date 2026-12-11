@@ -1,0 +1,106 @@
+{
+  "$schema": "../../schemas/reciter-timings.schema.json",
+  "schema_version": "1.0.0",
+  "id": "abdulmalik-alaskar",
+  "name": "Abdulmalik Alaskar",
+  "style": null,
+  "riwayah": "hafs",
+  "riwayah_name": "Hafs 'an 'Asim",
+  "verse_numbering": "hafs",
+  "audio_base_url": "https://server16.mp3quran.net/a_alaskar/Rewayat-Hafs-A-n-Assem/",
+  "audio_host": "server16.mp3quran.net",
+  "surah_count": 7,
+  "timed_surah_count": 7,
+  "complete_timed_surah_count": 7,
+  "ayah_timestamp_count": 392,
+  "is_complete_quran": false,
+  "timings_sources": [
+    "quranically-mms-ctc"
+  ],
+  "surahs": [
+    {
+      "surah": 30,
+      "file": "030.mp3",
+      "audio_url": "https://server16.mp3quran.net/a_alaskar/Rewayat-Hafs-A-n-Assem/030.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 60,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [420, 6920, 9380, 16900, 31560, 41840, 51340, 60140, 85100, 115340, 132960, 141760, 146720, 161380, 168280, 177700, 191020, 199460, 207260, 221120, 232560, 255840, 272460, 289780, 315000, 332400, 341320, 357460, 392020, 411260, 434240, 443360, 453940, 475300, 482940, 493240, 508800, 527340, 546000, 572460, 601100, 616320, 629140, 643940, 654120, 668120, 697380, 718540, 751220, 761780, 785100, 796340, 808480, 826040, 851320, 863660, 884560, 894040, 914160, 922540]
+    },
+    {
+      "surah": 36,
+      "file": "036.mp3",
+      "audio_url": "https://server16.mp3quran.net/a_alaskar/Rewayat-Hafs-A-n-Assem/036.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 83,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [9660, 13480, 16640, 20920, 25520, 30580, 39520, 46280, 57780, 71620, 82460, 96580, 112880, 122000, 138300, 153980, 162160, 167440, 183980, 198780, 210880, 219080, 226920, 243100, 249800, 256780, 265920, 272260, 287380, 296720, 310200, 320400, 328380, 339220, 350740, 360000, 373980, 384240, 393360, 401060, 417960, 426920, 433940, 442400, 449240, 458660, 469600, 497600, 505700, 517480, 526120, 536860, 550640, 562560, 577080, 587800, 597760, 604660, 611600, 616860, 629860, 637900, 649100, 656480, 663080, 674860, 686620, 698760, 709320, 722420, 732400, 744260, 751780, 758660, 767220, 776120, 786880, 799620, 810600, 820720, 832660, 847140, 858280]
+    },
+    {
+      "surah": 40,
+      "file": "040.mp3",
+      "audio_url": "https://server16.mp3quran.net/a_alaskar/Rewayat-Hafs-A-n-Assem/040.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 85,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [6620, 11220, 18620, 32240, 43620, 69280, 80340, 117240, 146340, 162520, 181400, 195200, 213220, 228200, 235940, 257400, 274160, 289000, 306960, 315440, 333180, 364780, 386840, 394460, 402660, 429000, 445840, 457560, 498620, 526160, 535740, 552180, 559080, 572220, 600700, 625080, 634120, 661740, 670120, 682120, 713860, 724320, 737940, 762140, 776700, 789060, 807400, 843200, 854760, 866640, 886620, 898580, 909440, 918660, 923920, 942620, 965820, 978260, 992820, 1004380, 1019940, 1041020, 1053500, 1064240, 1090220, 1103900, 1128220, 1161460, 1176500, 1186100, 1195940, 1202620, 1209480, 1217660, 1236400, 1249440, 1261180, 1285380, 1318060, 1328480, 1341440, 1349820, 1376060, 1397620, 1411020]
+    },
+    {
+      "surah": 69,
+      "file": "069.mp3",
+      "audio_url": "https://server16.mp3quran.net/a_alaskar/Rewayat-Hafs-A-n-Assem/069.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 52,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [7320, 13220, 18600, 25880, 31380, 36760, 45900, 62920, 67780, 78360, 85120, 94000, 102200, 108840, 116380, 120720, 128040, 139980, 148940, 160840, 168940, 172520, 176360, 179520, 190340, 201260, 204660, 209120, 213540, 217280, 221220, 226280, 237740, 245320, 250060, 255900, 261100, 266140, 270000, 272840, 277720, 284860, 292740, 299000, 303680, 307100, 311780, 319080, 325380, 333200, 338280, 342260]
+    },
+    {
+      "surah": 70,
+      "file": "070.mp3",
+      "audio_url": "https://server16.mp3quran.net/a_alaskar/Rewayat-Hafs-A-n-Assem/070.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 44,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [8080, 16980, 22020, 25800, 44500, 49520, 54360, 57560, 64360, 68360, 72980, 85360, 89620, 94800, 104180, 110260, 113680, 117940, 120800, 127580, 132060, 136620, 141100, 148780, 154840, 160320, 165540, 173580, 179740, 184740, 195840, 206020, 212880, 222800, 229200, 239180, 246580, 252060, 262940, 274220, 283720, 293880, 304320, 316300]
+    },
+    {
+      "surah": 71,
+      "file": "071.mp3",
+      "audio_url": "https://server16.mp3quran.net/a_alaskar/Rewayat-Hafs-A-n-Assem/071.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 28,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [6760, 18620, 23980, 28660, 45400, 51500, 57900, 73100, 78040, 86060, 92200, 99020, 110140, 114960, 118240, 125460, 133420, 139480, 145880, 150640, 157720, 169700, 174240, 189460, 197520, 215280, 222340, 233620]
+    },
+    {
+      "surah": 75,
+      "file": "075.mp3",
+      "audio_url": "https://server16.mp3quran.net/a_alaskar/Rewayat-Hafs-A-n-Assem/075.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 40,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [8340, 12340, 17420, 24280, 30840, 35420, 39300, 41940, 43980, 47000, 53940, 56420, 61280, 70020, 75840, 79180, 84400, 90020, 95300, 101500, 105440, 108100, 113720, 116800, 122920, 129540, 133400, 138400, 143140, 149080, 153820, 157780, 162900, 168320, 171040, 175980, 184200, 191220, 199280, 207400]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Quran Ayah Timestamps"
+message: "If you use this dataset in an app, publication, or research project, please cite it using the metadata below."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+repository-code: "https://github.com/wsyedr/quran-ayah-timestamps"
+url: "https://apps.apple.com/us/app/quranically/id6758282111"
+abstract: >-
+  An open-source, schema-validated dataset of 713,963 millisecond-precision
+  ayah start timestamps paired with canonical reference MP3 audio links across
+  125 Quran reciters and 13,175 surah recordings, curated and aligned by
+  Quranically (Sandala Labs).
+authors:
+  - name: "WaleedSR"
+  - name: "Sandala Labs"
+    website: "https://www.sandalalabs.com"
+keywords:
+  - quran
+  - ayah-timestamps
+  - speech-alignment
+  - forced-alignment
+  - quran-audio
+  - quranically
+  - open-dataset

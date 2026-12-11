@@ -1,0 +1,22 @@
+# Generated release bundles (created by scripts/export_bundle.py)
+dist/
+
+# Audio files should never be committed to this repository
+*.mp3
+*.m4a
+*.wav
+*.ogg
+*.flac
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

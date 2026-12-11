@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Browse All 125 Reciters (CATALOG.md)
+    url: https://github.com/wsyedr/quran-ayah-timestamps/blob/main/CATALOG.md
+    about: Check which reciters, riwayat, and surahs are currently indexed.
+  - name: Quranically on the App Store
+    url: https://apps.apple.com/us/app/quranically/id6758282111
+    about: Listen to curated recitations powered by this dataset.

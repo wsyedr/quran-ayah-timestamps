@@ -1,0 +1,43 @@
+name: Validate Dataset
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Schema, Integrity & Examples
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install jsonschema for strict Draft 2020-12 checks
+        run: python3 -m pip install --upgrade pip jsonschema
+
+      - name: Validate dataset and JSON schemas
+        run: python3 scripts/validate.py --strict-schema
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Smoke-test Python example
+        run: python3 examples/python/lookup_ayah.py mishari-rashid-al-afasy 2 255
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Smoke-test JavaScript example
+        run: node examples/javascript/lookup_ayah.mjs mishari-rashid-al-afasy 2 255

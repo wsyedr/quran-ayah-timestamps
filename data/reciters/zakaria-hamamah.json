@@ -1,0 +1,106 @@
+{
+  "$schema": "../../schemas/reciter-timings.schema.json",
+  "schema_version": "1.0.0",
+  "id": "zakaria-hamamah",
+  "name": "Zakaria Hamamah",
+  "style": null,
+  "riwayah": "hafs",
+  "riwayah_name": "Hafs 'an 'Asim",
+  "verse_numbering": "hafs",
+  "audio_base_url": "https://server9.mp3quran.net/zakariya/",
+  "audio_host": "server9.mp3quran.net",
+  "surah_count": 7,
+  "timed_surah_count": 7,
+  "complete_timed_surah_count": 7,
+  "ayah_timestamp_count": 351,
+  "is_complete_quran": false,
+  "timings_sources": [
+    "quranically-mms-ctc"
+  ],
+  "surahs": [
+    {
+      "surah": 32,
+      "file": "032.mp3",
+      "audio_url": "https://server9.mp3quran.net/zakariya/032.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 30,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [13500, 21620, 30680, 53140, 81820, 102680, 111460, 124780, 137500, 154340, 175220, 189060, 212420, 233160, 255220, 274260, 292020, 311380, 323020, 339140, 373340, 387980, 407420, 430540, 448640, 462780, 485640, 508460, 519220, 533700]
+    },
+    {
+      "surah": 36,
+      "file": "036.mp3",
+      "audio_url": "https://server9.mp3quran.net/zakariya/036.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 83,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [7360, 11080, 15740, 20600, 25940, 31820, 45260, 55300, 69480, 85840, 100580, 120080, 138560, 152400, 174220, 196500, 207520, 215960, 238860, 255860, 271020, 281620, 292960, 320680, 330080, 341880, 351800, 360300, 382740, 394800, 411340, 426000, 435420, 450520, 466400, 477840, 496540, 508580, 520400, 531520, 555560, 567120, 575960, 587100, 597620, 611380, 626200, 665520, 675660, 689360, 702860, 716040, 734040, 749120, 764460, 774840, 787400, 796900, 804780, 811800, 830320, 839200, 851060, 860040, 868360, 889280, 907000, 923140, 933660, 949020, 961840, 981260, 991700, 1000820, 1011600, 1023100, 1035600, 1052420, 1065480, 1081300, 1098440, 1118920, 1140160]
+    },
+    {
+      "surah": 44,
+      "file": "044.mp3",
+      "audio_url": "https://server9.mp3quran.net/zakariya/044.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 59,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [7080, 12180, 17260, 33460, 40500, 51580, 62620, 74780, 93180, 100660, 111440, 120060, 129000, 141080, 150820, 163400, 176880, 190580, 206460, 224440, 234020, 240360, 255460, 264700, 274780, 282760, 289360, 296720, 304920, 317560, 329660, 342700, 351240, 363860, 372740, 382960, 396680, 414820, 425020, 439100, 447300, 459880, 471640, 475760, 479760, 485520, 489160, 498440, 507140, 515540, 525240, 533640, 540160, 551500, 559040, 567080, 579160, 588220, 598800]
+    },
+    {
+      "surah": 56,
+      "file": "056.mp3",
+      "audio_url": "https://server9.mp3quran.net/zakariya/056.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 96,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [5740, 9460, 13620, 16780, 20660, 24300, 31520, 36760, 43800, 50980, 56660, 62440, 67940, 73400, 79040, 82920, 89360, 95920, 106000, 114740, 122620, 129720, 132180, 138360, 147960, 154960, 161420, 170160, 175380, 180740, 184960, 191560, 195340, 201200, 205320, 216260, 220880, 223680, 227880, 232200, 237820, 246900, 250600, 256600, 262240, 270160, 278100, 292940, 300780, 305880, 314620, 329260, 337780, 343340, 349260, 354520, 360180, 367540, 373640, 384840, 392580, 406140, 416380, 423040, 432320, 444260, 449440, 454560, 463780, 474720, 486760, 493980, 507420, 516840, 523620, 533840, 540020, 546700, 552340, 561960, 569380, 577080, 585000, 593260, 601240, 610580, 620860, 631960, 642480, 650840, 659520, 666280, 680180, 685440, 690280, 697200]
+    },
+    {
+      "surah": 67,
+      "file": "067.mp3",
+      "audio_url": "https://server9.mp3quran.net/zakariya/067.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 30,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [7260, 17960, 31700, 51560, 64520, 87020, 97900, 108740, 130420, 151800, 164960, 174300, 188760, 201200, 209020, 226140, 242720, 260640, 270380, 296560, 318300, 332940, 354420, 373860, 382360, 392360, 406880, 427300, 443580, 461200]
+    },
+    {
+      "surah": 76,
+      "file": "076.mp3",
+      "audio_url": "https://server9.mp3quran.net/zakariya/076.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 31,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [6880, 18500, 32860, 43320, 55540, 66020, 74940, 85040, 95840, 109940, 118540, 128940, 137580, 152700, 161480, 174480, 182280, 191020, 197700, 211880, 221800, 244160, 257880, 266560, 275100, 281140, 289200, 305360, 320880, 334440, 354720]
+    },
+    {
+      "surah": 85,
+      "file": "085.mp3",
+      "audio_url": "https://server9.mp3quran.net/zakariya/085.mp3",
+      "timings_source": "quranically-mms-ctc",
+      "timings_version": "mms_ctc_v1",
+      "timings_status": "complete",
+      "first_ayah": 1,
+      "ayah_count": 22,
+      "matches_hafs_count": true,
+      "ayah_start_ms": [6720, 14940, 19960, 25140, 29980, 35580, 40520, 48360, 62480, 75780, 94640, 116020, 122480, 128680, 133620, 138040, 142640, 148220, 152620, 159200, 168520, 174760]
+    }
+  ]
+}

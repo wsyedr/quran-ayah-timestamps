@@ -1,0 +1,42 @@
+name: Timestamp Correction
+description: Report a misaligned ayah boundary or submit a verified timestamp fix.
+title: "[Timing Fix] <reciter-id> - Surah <N>:<Ayah>"
+labels: ["timing-fix"]
+body:
+  - type: input
+    id: reciter_id
+    attributes:
+      label: Reciter ID
+      description: Slug from `data/reciters.json` or `CATALOG.md` (e.g., `mishari-rashid-al-afasy`).
+      placeholder: mishari-rashid-al-afasy
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Surah and Ayah
+      description: Specify `surah:ayah` (e.g., `2:255`).
+      placeholder: "2:255"
+    validations:
+      required: true
+  - type: input
+    id: current_ms
+    attributes:
+      label: Current timestamp (ms)
+      placeholder: "2345600"
+    validations:
+      required: false
+  - type: input
+    id: suggested_ms
+    attributes:
+      label: Suggested timestamp (ms)
+      placeholder: "2344900"
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe what happens at the boundary (e.g., cuts off previous ayah's last word, starts late, etc.).
+    validations:
+      required: true

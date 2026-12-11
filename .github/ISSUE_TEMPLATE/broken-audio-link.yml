@@ -1,0 +1,26 @@
+name: Broken Audio Link
+description: Report a reference MP3 URL that returns 404, times out, or points to the wrong surah.
+title: "[Broken Audio] <reciter-id> - Surah <N>"
+labels: ["broken-link"]
+body:
+  - type: input
+    id: reciter_id
+    attributes:
+      label: Reciter ID
+      placeholder: abdul-basit-abdul-samad-murattal
+    validations:
+      required: true
+  - type: input
+    id: audio_url
+    attributes:
+      label: Affected Audio URL
+      placeholder: https://server16.mp3quran.net/.../001.mp3
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Observed Behavior
+      description: Include HTTP status code (e.g., 404, 403, TLS error) or working replacement URL if known.
+    validations:
+      required: true

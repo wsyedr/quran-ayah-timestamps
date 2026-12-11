@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.json text diff=json
+*.py text diff=python
+*.swift text diff=swift
